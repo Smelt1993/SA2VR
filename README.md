@@ -1,1 +1,2 @@
 # SA2VR (Sonic Adventure 2: VR MOD )
+<img width="1828" height="860" alt="SA2VR Project Logo with S" src="https://github.com/user-attachments/assets/a9709506-631d-460f-954a-3c5315f6da57" />
