@@ -6,7 +6,11 @@
 
 **SA2VR** позволит пройти игру в объёмном, настоящем **VR 6DOF** режиме. Вы сможете физически заглядывать за спины героев, осматриваться на 360 градусов. Особенно это заметно в катсценах.
 
-<img width="420" height="236" alt="Shadow-Emerald" src="https://github.com/user-attachments/assets/5ea52768-1adf-4b9d-b414-8dbd23a95bf0" />
+<img width="420" height="236" alt="Shadow-Emerald" src="https://github.com/user-attachments/assets/0060124e-bad2-472b-a90e-43bd0b88a31a" /><img width="420" height="236" alt="Sonic-Shadow-Encounter" src="https://github.com/user-attachments/assets/38a916d3-b93b-4006-82d3-8b73edb1b0d3" />
+
+
+
+
 
 
 ### 🛠 Требования
