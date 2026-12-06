@@ -31,19 +31,27 @@
 Для работы мода необходимо установить [SA Mod Manager](https://github.com/X-Hax/SA-Mod-Manager).
 
 При первом запуске установить загрузчик модов:
+
 <img width="866" height="591" alt="image" src="https://github.com/user-attachments/assets/f806fc44-5ad3-4c96-b1c2-6cf536ebc443" />
+
 Затем из архива извлечите папку Mods и остальное содержимое в папку с sonic2app.exe (пример: D:\Program Files (x86)\Steam\steamapps\common\Sonic Adventure 2 ) При перезагрузке SA Mod Manager наш мод появится в списке, его нужно будет вкл.
+
 <img width="862" height="592" alt="image" src="https://github.com/user-attachments/assets/2366ee82-234c-4c7f-aeb0-ee71344359aa" />
 
-РАЗРЕШЕНИЕ ЭКРАНА И МЕТОД ВЫВОДА!
+### РАЗРЕШЕНИЕ ЭКРАНА И МЕТОД ВЫВОДА!
 
 Очень важно подобрать правильный метод вывода и размер экрана. Игра в окне без границ и минимум 4к разрешение задать для приемлемого качества изображения:
 
 4K UHD — 3840 × 2160 (Мыло и лестницы)
+
 5K — 5120 × 2880
+
 6K — 6144 × 3456
+
 8K UHD — 7680 × 4320 (Хорошее качество)
+
 10K — 9600 × 5400 (Максимальное, которое действительно вижу)
+
 12K — 11520 × 6480 (Риск крашей)
 
 <img width="864" height="593" alt="image" src="https://github.com/user-attachments/assets/d6181ae2-a787-4454-8631-67fc338e70be" />
