@@ -1,5 +1,7 @@
 # SA2VR (Sonic Adventure 2: VR MOD)
 
+Русский · [English](README.en.md)
+
 <img width="1828" height="860" alt="SA2VR Project Logo" src="https://github.com/user-attachments/assets/a9709506-631d-460f-954a-3c5315f6da57" />
 
 ## О моде
