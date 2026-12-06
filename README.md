@@ -36,6 +36,8 @@
 
 Затем из архива извлечите папку Mods и остальное содержимое в папку с sonic2app.exe (пример: D:\Program Files (x86)\Steam\steamapps\common\Sonic Adventure 2 ) При перезагрузке SA Mod Manager наш мод появится в списке, его нужно будет вкл.
 
+<img width="1162" height="536" alt="image" src="https://github.com/user-attachments/assets/2f4c2d95-48aa-433d-a9e3-def61c2975a5" />
+
 <img width="862" height="592" alt="image" src="https://github.com/user-attachments/assets/2366ee82-234c-4c7f-aeb0-ee71344359aa" />
 
 ### РАЗРЕШЕНИЕ ЭКРАНА И МЕТОД ВЫВОДА!
