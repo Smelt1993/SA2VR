@@ -6,8 +6,16 @@
 
 **SA2VR** позволит пройти игру в объёмном, настоящем **VR 6DOF** режиме. Вы сможете физически заглядывать за спины героев, осматриваться на 360 градусов. Особенно это заметно в катсценах.
 
-<img width="420" height="236" alt="Shadow-Emerald" src="https://github.com/user-attachments/assets/0060124e-bad2-472b-a90e-43bd0b88a31a" /><img width="420" height="236" alt="Sonic-Shadow-Encounter" src="https://github.com/user-attachments/assets/38a916d3-b93b-4006-82d3-8b73edb1b0d3" />
-<img width="420" height="236" alt="Eggman-Entrance" src="https://github.com/user-attachments/assets/fc88671f-617f-4e34-a0a4-38a4dfb5519a" /><img width="420" height="236" alt="Tornado-Eggman" src="https://github.com/user-attachments/assets/d7685f3d-7324-4a92-a0f6-96892ed2f6c7" />
+<table>
+  <tr>
+    <td><img width="400" height="225" alt="Shadow-Emerald" src="https://github.com/user-attachments/assets/0060124e-bad2-472b-a90e-43bd0b88a31a" /></td>
+    <td><img width="400" height="225" alt="Sonic-Shadow-Encounter" src="https://github.com/user-attachments/assets/38a916d3-b93b-4006-82d3-8b73edb1b0d3" /></td>
+  </tr>
+  <tr>
+    <td><img width="400" height="225" alt="Eggman-Entrance" src="https://github.com/user-attachments/assets/fc88671f-617f-4e34-a0a4-38a4dfb5519a" /></td>
+    <td><img width="400" height="225" alt="Tornado-Eggman" src="https://github.com/user-attachments/assets/d7685f3d-7324-4a92-a0f6-96892ed2f6c7" /></td>
+  </tr>
+</table>
 
 В самом геймплее тоже всё хорошо, плоской gif не передать ощущение плавности и глубины изображения:
 
