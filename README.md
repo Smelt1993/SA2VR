@@ -2,7 +2,8 @@
 
 Русский · [English](README.en.md)
 
-<img width="1828" height="860" alt="SA2VR Project Logo" src="https://github.com/user-attachments/assets/a9709506-631d-460f-954a-3c5315f6da57" />
+<img width="1828" height="860" alt="SA2VR Project Logo" src="https://github.com/user-attachments/assets/0d1922a0-0a1e-4ae9-b878-6286cf424fae" />
+
 
 ## О моде
 
